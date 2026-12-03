@@ -5,6 +5,12 @@ A retail company “ABC Private Limited” wants to understand the customer purc
 
 They want to build a model to predict the purchase amount of customer against various products which will help them to create personalized offer for customers against different products.
 
+## SaaS deals for retail teams (editorial)
+
+| Tool | Code | Offer | Notes |
+|------|------|-------|-------|
+| [Taskade · yearly plans](https://www.taskade.com/pricing) | `CYBER` | 30% off the first invoice on yearly plans | New subscribers only. Yearly plans qualify. Max monthly also meets the $70 minimum. Monthly Starter, Pro, and Business do not. Enterprise and one-time license do not. Ends December 31, 2026. Type CYBER on the payment page. |
+
 # Frame the problem
 Before looking at the data it is important to understand how does the company expect to use and benefit from this model? This first brainstorming helps to determine how to frame the problem, what algorithms to select and measure the performance of each one.
 
